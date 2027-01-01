@@ -13,6 +13,8 @@ App store for Android TV and phone. Live TV, browser, voice commands, Downloader
 İndirme bağlantısı hep aynıdır; her zaman en yeni sürümü indirir.
 The download link never changes; it always gives the latest version.
 
+Downloader kodu / Downloader code: **9819073**
+
 Browsy kodu / Browsy code: **5005**
 
 Tanıtım sayfası / Promo page: https://erdincozy.github.io/CrystalTV-Store/
