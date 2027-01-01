@@ -29,6 +29,7 @@ Tanıtım sayfası / Promo page: https://erdincozy.github.io/CrystalTV-Store/
 - Downloader ve Browsy kodları / Downloader and Browsy codes
 - Telefondan TV'ye dosya alma / Receive files from phone to TV
 - Sesli komut / Voice commands
+- VPN sekmesi: tek dokunuşla tüm sistem VPN bağlantısı / VPN tab: whole-system VPN connection with one tap
 - Açık ve koyu tema, kumandayla tam uyumlu / Light and dark theme, fully remote-friendly
 
 © 2027 Erdinç Özyıldırım — Crystal TV Store. Tüm hakları saklıdır. / All rights reserved.
